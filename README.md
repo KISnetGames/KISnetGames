@@ -33,4 +33,4 @@ I act as product owner and project manager, and use AI coding agents and local l
 
 ## Contact
 
-[jmonczewski70@gmail.com](mailto:jmonczewski70@gmail.com)
+Contact email: [jmonczewski70@gmail.com](mailto:jmonczewski70@gmail.com)
