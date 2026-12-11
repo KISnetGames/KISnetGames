@@ -6,7 +6,7 @@ I spent 16 years in multi-unit restaurant operations with a growing Domino's fra
 
 ## Projects
 
-### [KISnet-POS](https://github.com/Jmonczewski-droid/kisnet-pos): Restaurant point-of-sale system
+### [KISnet-POS](https://github.com/KISnetGames/kisnet-pos): Restaurant point-of-sale system
 **What:** A POS with Host, Server, Bar, Kitchen, and Admin stations, plus time cards, menu and recipe management, and sales and food-usage reports.
 **Why:** I wrote the workflow from an operator's point of view first, then built the software to match it, so the system fits the shift instead of the other way around.
 **Stack:** Python, FastAPI, SQLAlchemy, Alembic, SQLite/PostgreSQL, JavaScript. 98 automated tests.
